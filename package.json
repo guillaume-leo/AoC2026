@@ -1,0 +1,25 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "repl": "nbb nrepl-server :port 1337",
+    "day": "nbb -m"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guillaume-leo/AoC2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/guillaume-leo/AoC2026/issues"
+  },
+  "homepage": "https://github.com/guillaume-leo/AoC2026#readme",
+  "dependencies": {
+    "nbb": "^1.6.215"
+  }
+}

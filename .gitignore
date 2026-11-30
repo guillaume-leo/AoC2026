@@ -1,0 +1,21 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+ 
+# nbb (dépendances Clojure téléchargées)
+.nbb/
+ 
+# REPL
+.nrepl-port
+.cpcache/
+ 
+# Éditeurs et outils Clojure
+.calva/
+.lsp/.cache/
+.clj-kondo/.cache/
+.vscode/
+.idea/
+ 
+# macOS
+.DS_Store
+ 
