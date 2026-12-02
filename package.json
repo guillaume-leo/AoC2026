@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "repl": "nbb nrepl-server :port 1337",
-    "day": "nbb -m"
+    "repl": "nbb --classpath src nrepl-server :port 1337",
+    "day": "nbb --classpath src -m"
   },
   "repository": {
     "type": "git",
